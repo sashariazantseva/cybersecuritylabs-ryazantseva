@@ -1,0 +1,52 @@
+Delivered-To: sasha123444sasha@gmail.com
+Received: by 2002:a05:7412:2592:b0:23c:4a27:709d with SMTP id r18csp11831897rdh;
+        Sun, 29 Nov 2026 13:05:25 -0800 (PST)
+X-Received: by 2002:a17:903:41cd:b0:2ed:1b26:2bf2 with SMTP id d9443c01a7336-2f03ef5a3ebmr321966875ad.3.1795986325501;
+        Sun, 29 Nov 2026 13:05:25 -0800 (PST)
+Return-Path: <sasha.priymak16@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id d9443c01a7336-2f03f0c9cb9sor153276285ad.3.2026.11.29.13.05.25
+        for <sasha123444sasha@gmail.com>
+        (Google Transport Security);
+        Sun, 29 Nov 2026 13:05:25 -0800 (PST)
+Received-SPF: pass (google.com: domain of sasha.priymak16@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=uayrvm09;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of sasha.priymak16@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=sasha.priymak16@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1795986325; x=1796591125; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:mime-version:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=Y1Qhk6OVV0e1KHnqqJr4l+Iheqj7qdPNCoL3193HeJQ=;
+        b=uayrvm09TC8d/2Ostbruqwe04bYuUY8yrFUui6aJKxiZxXCIXurcrztnDkTFCfF2pN
+X-Received: by 2002:a17:903:98b:b0:2e8:1929:c8e4 with SMTP id
+ d9443c01a7336-2f03f2115dcmr344959275ad.60.1795986324898; Sun, 29 Nov 2026
+ 13:05:24 -0800 (PST)
+MIME-Version: 1.0
+From: =?UTF-8?B?0JDQu9C10LrRgdCw0L3QtNGA0LAg0KDRj9C30LDQvdGG0LXQstCw?= <sasha.priymak16@gmail.com>
+Date: Sun, 29 Nov 2026 22:05:11 +0100
+Message-ID: <CABTA-j1DTZu2W5iF3eFipdea_kqXtynVeSz=4vp18S7gNjnuFw@mail.gmail.com>
+Subject: =?UTF-8?B?0JvQoDU6INC30LLQuNGH0LDQudC90LjQuSDQu9C40YHRgg==?=
+To: sasha123444sasha@gmail.com
+Content-Type: multipart/mixed; boundary="000000000000eaeb91066170a602"
+
+--000000000000eaeb91066170a602
+Content-Type: multipart/alternative; boundary="000000000000eaeb90066170a600"
+
+--000000000000eaeb90066170a600
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: base64
+
+ICDQn9GA0LjQstGW0YIhINCX0YPRgdGC0YDRltGH0LDRlNC80L7RgdGPINC30LDQstGC0YDQsCDQ
+viAxNTowMCDQsdGW0LvRjyDQpdCd0JXQoy4NCg==
+--000000000000eaeb90066170a600--
+--000000000000eaeb91066170a602
+Content-Type: application/octet-stream; name="public_key_1.asc"
+Content-Disposition: attachment; filename="public_key_1.asc"
+Content-Transfer-Encoding: base64
+
+LS0tLS1CRUdJTiBQR1AgUFVCTElDIEtFWSBCTE9DSy0tLS0tDQo=
+--000000000000eaeb91066170a602--
